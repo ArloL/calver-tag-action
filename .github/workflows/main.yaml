@@ -52,7 +52,7 @@ jobs:
       with:
         persist-credentials: true
     - id: tag-and-push
-      uses: ./
+      uses: $/
     - name: Create Release
       env:
         GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
